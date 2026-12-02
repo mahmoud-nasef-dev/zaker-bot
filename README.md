@@ -1,3 +1,44 @@
+# Zaker — AI Study Assistant
+
+Zaker is a Telegram bot that helps university students study. It reads lecture PDFs, explains them in Arabic, and turns them into quizzes.
+
+Try it: [@trans_service_egypt_bot](https://t.me/trans_service_egypt_bot)
+
+## Features
+
+- **Lecture PDF analysis** — quick summary, detailed explanation with examples, English-to-Arabic terms, interactive quiz, and step-by-step exercises
+- **Translation and summarising** — English text translated and summarised in Arabic
+- **Gamification** — XP points, 6 levels (Beginner to Legend), daily gift, streaks, leaderboard, and friend invites
+
+## Tech
+
+Python 3.11, python-telegram-bot, Google Gemini AI, pypdf, SQLite, Railway.
+
+## How to run
+
+```bash
+git clone https://github.com/mahmoud-nasef-dev/zaker-bot.git
+cd zaker-bot
+pip install -r requirements.txt
+```
+
+Create a `.env` file with your keys (never commit this file):
+
+```
+GEMINI_API_KEY=your_key_here
+TELEGRAM_BOT_TOKEN=your_token_here
+```
+
+Then run:
+
+```bash
+python bot.py
+```
+
+Or just use the live bot on Telegram — no setup needed.
+
+---
+
 <div align="center">
 
 # 🎓 ذاكر - Zaker
