@@ -2,7 +2,7 @@
 
 Zaker is a Telegram bot that helps university students study. It reads lecture PDFs, explains them in Arabic, and turns them into quizzes.
 
-Try it: [@trans_service_egypt_bot](https://t.me/trans_service_egypt_bot)
+> ⚠️ The live Telegram bot is currently offline — it was deleted from Telegram on 2026-12-03 because of a hosting problem. The code in this repo still works; run it yourself with the instructions below.
 
 ## Features
 
@@ -35,7 +35,7 @@ Then run:
 python bot.py
 ```
 
-Or just use the live bot on Telegram — no setup needed.
+The live bot is currently offline, so run it yourself for now.
 
 ---
 
@@ -47,7 +47,6 @@ Or just use the live bot on Telegram — no setup needed.
 
 بوت تيليجرام يساعد الطلاب الجامعيين في الدراسة باستخدام الذكاء الاصطناعي
 
-[![Telegram Bot](https://img.shields.io/badge/Telegram-@trans__service__egypt__bot-blue?style=for-the-badge&logo=telegram)](https://t.me/trans_service_egypt_bot)
 [![Python](https://img.shields.io/badge/Python-3.11+-green?style=for-the-badge&logo=python)](https://www.python.org/)
 [![Railway](https://img.shields.io/badge/Railway-Deployed-purple?style=for-the-badge&logo=railway)](https://railway.app/)
 
@@ -108,6 +107,8 @@ Or just use the live bot on Telegram — no setup needed.
 ---
 
 ## 🚀 طريقة الاستخدام
+
+⚠️ البوت الحي متوقف حالياً بسبب مشكلة في الاستضافة — شغّل الكود بنفسك من الخطوات اللي تحت.
 
 ### 1. افتح البوت على تيليجرام
 [**@trans_service_egypt_bot**](https://t.me/trans_service_egypt_bot)
